@@ -34,3 +34,8 @@ int main()
     system("pause");
     return 0;
 }
+
+
+//Deadlock is a situation where two or more processes/threads are waiting for each other forever, and none of them can proceed.
+//Deadlock is a situation in which a set of processes are blocked
+//because each process is holding a resource and waiting for another resource acquired by some other process.
